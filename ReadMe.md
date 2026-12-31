@@ -27,7 +27,5 @@
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 <p align="center">
-  <img src="./Neon%20Developer%20Intro_GOKUL%20M.gif"
-       width="100%"
-       alt="GOKUL M - Animated Developer Banner">
+  <img src="banner.gif" width="100%" alt="GOKUL M">
 </p>
