@@ -25,3 +25,7 @@
 [![](https://komarev.com/ghpvc/?username=gokul81&icon=7&color=2)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+<p align="center">
+  <img src="./Neon Developer Intro_GOKUL M.gif" width="100%">
+</p>
