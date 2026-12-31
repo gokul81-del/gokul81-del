@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./Neon%20Developer%20Intro_GOKUL%20M.gif"
+  <img src="./banner.gif"
        width="100%"
        alt="GOKUL M - Animated Developer Banner">
 </p>
